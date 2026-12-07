@@ -6,7 +6,7 @@ icon: git
 
 # Paid OSS bounties
 
-Trang này được tạo tự động bởi workflow oss-scout (`scripts/find-bounties.mjs`) vào 2026-11-30. Script tìm các issue đang mở có nhãn bounty (ví dụ `💎 Bounty` của Algora, hoặc `[$250]` trong tiêu đề của Expensify), chưa ai nhận, cập nhật trong 120 ngày gần đây. Trước khi chấm điểm, script lọc độ tin cậy của repo để loại các repo "bounty farm" (repo lập ra chỉ để câu lượt attempt): chỉ giữ repo có từ 200★ trở lên, được tạo cách đây ít nhất 6 tháng, không phải fork hay repo đã archive, tên repo không chứa bounty/hunter/livefire/airdrop. Lịch sử đã trả thưởng được tra bằng số issue có nhãn `💰 Rewarded` của repo (cột Paid before; `0 ⚠` nghĩa là chưa thấy bằng chứng repo từng trả tiền). Issue có hơn 15 người attempt được tách sang mục Crowded, không xếp hạng. Điểm 0-100: tiền thưởng (tối đa 25, thang log, trần $1000), mức cạnh tranh theo số người đã /attempt hoặc mở PR (tối đa 30), độ tin cậy của repo (tối đa 25: số sao và lịch sử trả thưởng), độ mới (tối đa 10), độ phù hợp với QA automation (tối đa 10: ngôn ngữ TypeScript/JavaScript/Go/Python và từ khóa test, Playwright, e2e, CI, flaky, lint, cli), trừ điểm nếu chưa rõ số tiền, mô tả quá dài hoặc chưa rõ quy định AI. Issue đã được trả thưởng và repo cấm nội dung do AI tạo ra đã bị loại.
+Trang này được tạo tự động bởi workflow oss-scout (`scripts/find-bounties.mjs`) vào 2026-12-07. Script tìm các issue đang mở có nhãn bounty (ví dụ `💎 Bounty` của Algora, hoặc `[$250]` trong tiêu đề của Expensify), chưa ai nhận, cập nhật trong 120 ngày gần đây. Trước khi chấm điểm, script lọc độ tin cậy của repo để loại các repo "bounty farm" (repo lập ra chỉ để câu lượt attempt): chỉ giữ repo có từ 200★ trở lên, được tạo cách đây ít nhất 6 tháng, không phải fork hay repo đã archive, tên repo không chứa bounty/hunter/livefire/airdrop. Lịch sử đã trả thưởng được tra bằng số issue có nhãn `💰 Rewarded` của repo (cột Paid before; `0 ⚠` nghĩa là chưa thấy bằng chứng repo từng trả tiền). Issue có hơn 15 người attempt được tách sang mục Crowded, không xếp hạng. Điểm 0-100: tiền thưởng (tối đa 25, thang log, trần $1000), mức cạnh tranh theo số người đã /attempt hoặc mở PR (tối đa 30), độ tin cậy của repo (tối đa 25: số sao và lịch sử trả thưởng), độ mới (tối đa 10), độ phù hợp với QA automation (tối đa 10: ngôn ngữ TypeScript/JavaScript/Go/Python và từ khóa test, Playwright, e2e, CI, flaky, lint, cli), trừ điểm nếu chưa rõ số tiền, mô tả quá dài hoặc chưa rõ quy định AI. Issue đã được trả thưởng và repo cấm nội dung do AI tạo ra đã bị loại.
 
 > Lưu ý: bounty rất cạnh tranh, số tiền và số lượt attempt có thể đã đổi từ lúc tạo trang. Hãy đọc kỹ CONTRIBUTING và luật của repo trước khi làm, luôn khai báo (disclose) khi có AI hỗ trợ, và đừng spam `/attempt`. Bộ lọc chỉ giảm rủi ro, không thay thế việc tự kiểm tra repo và người ra bounty. Mục AI: `disclose` nghĩa là repo yêu cầu khai báo, `unknown` nghĩa là chưa tìm thấy quy định rõ ràng. Mục Paid before: `Upwork` nghĩa là repo trả qua Upwork (không có nhãn để đếm), `?` nghĩa là chưa tra được.
 
@@ -14,17 +14,17 @@ Trang này được tạo tự động bởi workflow oss-scout (`scripts/find-b
 
 | Score | $ | Issue | Title | Attempts | ★ stars | Paid before | Lang | AI | Updated |
 |---:|---:|---|---|---:|---:|---:|---|---|---|
-| 60 | $300 | [go-gitea/gitea#4898](https://github.com/go-gitea/gitea/issues/4898) | Add inline comments on commits | 10 | 59k | 5 | Go | disclose | 2026-11-01 |
-| 45 | ? | [FreezingMoon/AncientBeast#700](https://github.com/FreezingMoon/AncientBeast/issues/700) | time panic \[bounty: 9 XTR\] | 0 | 1.9k | 0 ⚠ | TypeScript | unknown | 2026-11-29 |
-| 45 | ? | [FreezingMoon/AncientBeast#994](https://github.com/FreezingMoon/AncientBeast/issues/994) | player coded cursor sprites \[bounty: 20 XTR\] | 0 | 1.9k | 0 ⚠ | TypeScript | unknown | 2026-11-29 |
-| 44 | ? | [Ikalus1988/MisakaNet#5849](https://github.com/Ikalus1988/MisakaNet/issues/5849) | \[Bounty\] Answer the 2 linked question(s) | 0 | 567 | 0 ⚠ | Python | unknown | 2026-11-29 |
-| 38 | ? | [Ikalus1988/MisakaNet#5905](https://github.com/Ikalus1988/MisakaNet/issues/5905) | \[Bounty\] Answer the 2 linked question(s) | 1 | 567 | 0 ⚠ | Python | unknown | 2026-11-28 |
-| 37 | ? | [Ikalus1988/MisakaNet#4876](https://github.com/Ikalus1988/MisakaNet/issues/4876) | \[Bounty\]\[$0\]\[corpus\] devops 20 篇缺 verify：补一条可执行的确认，或标记失效 | 1 | 567 | 0 ⚠ | Python | unknown | 2026-11-22 |
-| 37 | ? | [Ikalus1988/MisakaNet#4874](https://github.com/Ikalus1988/MisakaNet/issues/4874) | \[Bounty\]\[$0\]\[corpus\] 48 篇 draft：每篇给一个 promote/retire 的判据 | 1 | 567 | 0 ⚠ | Python | unknown | 2026-11-22 |
-| 32 | ? | [Ikalus1988/MisakaNet#1258](https://github.com/Ikalus1988/MisakaNet/issues/1258) | Start here: give your coding agent a failure memory (MCP, 60 seconds) | 1 | 567 | 0 ⚠ | Python | unknown | 2026-11-22 |
-| 30 | ? | [FreezingMoon/AncientBeast#2246](https://github.com/FreezingMoon/AncientBeast/issues/2246) | cursor state to showcase active unit better \[bounty: 6 XTR\] | 3 | 1.9k | 0 ⚠ | TypeScript | unknown | 2026-11-15 |
-| 26 | ? | [shanalikhan/code-settings-sync#143](https://github.com/shanalikhan/code-settings-sync/issues/143) | Considering disabled extensions | 3 | 4.1k | ? | TypeScript | unknown | 2026-11-16 |
+| 62 | $300 | [go-gitea/gitea#4898](https://github.com/go-gitea/gitea/issues/4898) | Add inline comments on commits | 10 | 60k | 5 | Go | disclose | 2026-12-01 |
+| 44 | ? | [Ikalus1988/MisakaNet#5849](https://github.com/Ikalus1988/MisakaNet/issues/5849) | \[Bounty\] Answer the 2 linked question(s) | 0 | 569 | 0 ⚠ | Python | unknown | 2026-12-05 |
+| 44 | ? | [FreezingMoon/AncientBeast#994](https://github.com/FreezingMoon/AncientBeast/issues/994) | player coded cursor sprites \[bounty: 20 XTR\] | 0 | 1.9k | 0 ⚠ | TypeScript | unknown | 2026-11-29 |
+| 38 | ? | [Ikalus1988/MisakaNet#5905](https://github.com/Ikalus1988/MisakaNet/issues/5905) | \[Bounty\] Answer the 2 linked question(s) | 1 | 569 | 0 ⚠ | Python | unknown | 2026-12-05 |
+| 37 | ? | [Ikalus1988/MisakaNet#4876](https://github.com/Ikalus1988/MisakaNet/issues/4876) | \[Bounty\]\[$0\]\[corpus\] devops 20 篇缺 verify：补一条可执行的确认，或标记失效 | 1 | 569 | 0 ⚠ | Python | unknown | 2026-11-22 |
+| 37 | ? | [Ikalus1988/MisakaNet#4874](https://github.com/Ikalus1988/MisakaNet/issues/4874) | \[Bounty\]\[$0\]\[corpus\] 48 篇 draft：每篇给一个 promote/retire 的判据 | 1 | 569 | 0 ⚠ | Python | unknown | 2026-11-22 |
+| 36 | ? | [stashapp/stash#13](https://github.com/stashapp/stash/issues/13) | Scene upload from UI | 1 | 14k | 0 ⚠ | Go | unknown | 2026-12-04 |
+| 34 | ? | [shanalikhan/code-settings-sync#396](https://github.com/shanalikhan/code-settings-sync/issues/396) | Upload/Download Conflicts | 1 | 4.1k | 0 ⚠ | TypeScript | unknown | 2026-12-05 |
+| 32 | ? | [Ikalus1988/MisakaNet#1258](https://github.com/Ikalus1988/MisakaNet/issues/1258) | Start here: give your coding agent a failure memory (MCP, 60 seconds) | 1 | 569 | 0 ⚠ | Python | unknown | 2026-11-22 |
 | 22 | ? | [FreezingMoon/AncientBeast#2537](https://github.com/FreezingMoon/AncientBeast/issues/2537) | indicate selected ability when targeting \[bounty: 14 XTR\] | 4 | 1.9k | 0 ⚠ | TypeScript | unknown | 2026-11-24 |
+| 18 | ? | [shanalikhan/code-settings-sync#143](https://github.com/shanalikhan/code-settings-sync/issues/143) | Considering disabled extensions | 4 | 4.1k | 0 ⚠ | TypeScript | unknown | 2026-12-05 |
 
 ## Crowded (>15 attempts)
 
@@ -34,15 +34,15 @@ Quá đông người, không xếp hạng (hiện 6 issue, chỉ liệt kê 6 is
 |---:|---|---:|
 | $250 | [onyx-dot-app/onyx#2281](https://github.com/onyx-dot-app/onyx/issues/2281) | 50 |
 | $50 | [arakoodev/EdgeChains#290](https://github.com/arakoodev/EdgeChains/issues/290) | 65 |
-| $30 | [arakoodev/EdgeChains#273](https://github.com/arakoodev/EdgeChains/issues/273) | 63 |
-| $25 | [arakoodev/EdgeChains#279](https://github.com/arakoodev/EdgeChains/issues/279) | 40 |
+| $30 | [arakoodev/EdgeChains#273](https://github.com/arakoodev/EdgeChains/issues/273) | 64 |
+| $25 | [arakoodev/EdgeChains#279](https://github.com/arakoodev/EdgeChains/issues/279) | 42 |
 | $20 | [highlight/highlight#8032](https://github.com/highlight/highlight/issues/8032) | 64 |
-| $15 | [flydelabs/flyde#112](https://github.com/flydelabs/flyde/issues/112) | 43 |
+| $15 | [flydelabs/flyde#112](https://github.com/flydelabs/flyde/issues/112) | 46 |
 
 ## Top 10 chi tiết
 
 <details>
-<summary><b>60</b> · $300 · go-gitea/gitea#4898: Add inline comments on commits</summary>
+<summary><b>62</b> · $300 · go-gitea/gitea#4898: Add inline comments on commits</summary>
 
 [Mở issue trên GitHub](https://github.com/go-gitea/gitea/issues/4898)
 
@@ -64,18 +64,27 @@ Update: there were some attempts but they failed to make attachment management r
 </details>
 
 <details>
-<summary><b>45</b> · ? · FreezingMoon/AncientBeast#700: time panic \[bounty: 9 XTR\]</summary>
+<summary><b>44</b> · ? · Ikalus1988/MisakaNet#5849: \[Bounty\] Answer the 2 linked question(s)</summary>
 
-[Mở issue trên GitHub](https://github.com/FreezingMoon/AncientBeast/issues/700)
+[Mở issue trên GitHub](https://github.com/Ikalus1988/MisakaNet/issues/5849)
 
 ```text
-When a finite time pool is picked, the close icon from the full screen views should be glowing (but hopefully not the frame itself).
+# [Bounty] `element playwright visible` — answer 2 linked question(s)
+
+## Context
+
+These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure.
+
+- #5058 — [Question] Playwright click on hidden tab-panel control
+- #5830 — [Question] Playwright selectOption timed out because the target select was inside a collaps
+
+_Shared vocabulary that grouped them: `element`, `playwr
 ```
 
 </details>
 
 <details>
-<summary><b>45</b> · ? · FreezingMoon/AncientBeast#994: player coded cursor sprites \[bounty: 20 XTR\]</summary>
+<summary><b>44</b> · ? · FreezingMoon/AncientBeast#994: player coded cursor sprites \[bounty: 20 XTR\]</summary>
 
 [Mở issue trên GitHub](https://github.com/FreezingMoon/AncientBeast/issues/994)
 
@@ -86,34 +95,12 @@ The `interface/cursor.png` should be color coded for each player, at least the c
 </details>
 
 <details>
-<summary><b>44</b> · ? · Ikalus1988/MisakaNet#5849: \[Bounty\] Answer the 2 linked question(s)</summary>
-
-[Mở issue trên GitHub](https://github.com/Ikalus1988/MisakaNet/issues/5849)
-
-```text
-# [Bounty] Answer the 2 linked question(s)
-
-## Context
-
-These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure.
-
-- #5058 — [Question] Playwright click on hidden tab-panel control
-- #5830 — [Question] Playwright selectOption timed out because the target select was inside a collaps
-
-_Shared vocabulary that grouped them: `element`, `playwright`, `visible`._
-
-## Deli
-```
-
-</details>
-
-<details>
 <summary><b>38</b> · ? · Ikalus1988/MisakaNet#5905: \[Bounty\] Answer the 2 linked question(s)</summary>
 
 [Mở issue trên GitHub](https://github.com/Ikalus1988/MisakaNet/issues/5905)
 
 ```text
-# [Bounty] Answer the 2 linked question(s)
+# [Bounty] `failed fetch https operation` — answer 2 linked question(s)
 
 ## Context
 
@@ -122,7 +109,7 @@ These intakes ask about something no lesson covers. Measured through the product
 - #5882 — [Question] uv install phone-harness from PyPI times out after retries; find a safe fallback
 - #5884 — [Question] uv cannot fetch Playwright from PyPI because the index request times out
 
-_Shared vocabulary that grouped them: `failed`, `fetch`
+_Shared vocabulary that gr
 ```
 
 </details>
@@ -183,6 +170,36 @@ B 组另外开了一条跟踪 issue（不是赏金）：`#4889`。把 B 组塞�
 </details>
 
 <details>
+<summary><b>36</b> · ? · stashapp/stash#13: Scene upload from UI</summary>
+
+[Mở issue trên GitHub](https://github.com/stashapp/stash/issues/13)
+
+```text
+https://github.com/stashapp/StashServer/issues/45
+```
+
+</details>
+
+<details>
+<summary><b>34</b> · ? · shanalikhan/code-settings-sync#396: Upload/Download Conflicts</summary>
+
+[Mở issue trên GitHub](https://github.com/shanalikhan/code-settings-sync/issues/396)
+
+```text
+[<img alt="Issuehunt badges" src="https://img.shields.io/badge/IssueHunt-%2480%20Funded-%2300A156.svg" />](https://oss.issuehunt.io/r/shanalikhan/code-settings-sync/issues/396)
+
+First of all: Thank you! You've developed a really awesome, must-have tool!
+
+Now, straight to my problem.
+I want to keep settings synced between 2 PCs, but I'm always getting "conflicts" when downloading because the extension thinks my local settings have diverged from the gist (when IMO that's not the case, of course).
+
+I keep getting errors like this:
+> Failed to save 'settings.json': The content on disk is newer. Cl
+```
+
+</details>
+
+<details>
 <summary><b>32</b> · ? · Ikalus1988/MisakaNet#1258: Start here: give your coding agent a failure memory (MCP, 60 seconds)</summary>
 
 [Mở issue trên GitHub](https://github.com/Ikalus1988/MisakaNet/issues/1258)
@@ -204,39 +221,16 @@ B 组另外开了一条跟踪 issue（不是赏金）：`#4889`。把 B 组塞�
 </details>
 
 <details>
-<summary><b>30</b> · ? · FreezingMoon/AncientBeast#2246: cursor state to showcase active unit better \[bounty: 6 XTR\]</summary>
+<summary><b>22</b> · ? · FreezingMoon/AncientBeast#2537: indicate selected ability when targeting \[bounty: 14 XTR\]</summary>
 
-[Mở issue trên GitHub](https://github.com/FreezingMoon/AncientBeast/issues/2246)
-
-```text
-When hovering active unit, the cursor should turn into a ["progress" type of pointer ](https://www.w3schools.com/cssref/tryit.php?filename=trycss_cursor) if there's no ability selected or unit is not a viable target anyway.
-```
-
-</details>
-
-<details>
-<summary><b>26</b> · ? · shanalikhan/code-settings-sync#143: Considering disabled extensions</summary>
-
-[Mở issue trên GitHub](https://github.com/shanalikhan/code-settings-sync/issues/143)
+[Mở issue trên GitHub](https://github.com/FreezingMoon/AncientBeast/issues/2537)
 
 ```text
-[<img alt="Issuehunt badges" src="https://img.shields.io/badge/IssueHunt-%24120%20Funded-%2300A156.svg" />](https://oss.issuehunt.io/r/shanalikhan/code-settings-sync/issues/143)
+When targeting an ability, the ability's icon should be showcased above the hexagon hovered (along with its frame).
 
-**Visual Studio Code Version :** 1.7.1
-**Code Sync Settings Version :** 2.3.8
-**Operating System :** W10
-**Occurs On:** [Upload / Download]
-**Proxy Enabled:** No
+Should be temporary (like the yellow text tooltip is basically); the cancel one should show icon as well, the cancel.svg
 
-As of version 1.7, VSCode introduced _[disabled extensions](http://code.visualstudio.com/updates/v1_7#_disable-extensions)_. 
-
-We're excited to find these supported by this beloved plugin soon, hopefully! ;) Thank you!
-
----
-
-<details>
-<summary>
-<b>IssueHunt
+Relies on #1584 probably, so we can load svg files as textures, based on that, icons could be added on the fly #678
 ```
 
 </details>

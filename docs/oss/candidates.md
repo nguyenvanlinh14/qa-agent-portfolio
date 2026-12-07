@@ -6,7 +6,7 @@ icon: git
 
 # OSS candidates
 
-Trang này được tạo tự động bởi workflow oss-scout (`scripts/find-good-first-issues.mjs --detail`) vào 2026-11-30. Điểm càng cao càng đáng thử trước; xem cách tính trong [OSS Playbook](https://github.com/nguyenvanlinh14/qa-agent-portfolio/blob/main/docs/open-source-playbook.md).
+Trang này được tạo tự động bởi workflow oss-scout (`scripts/find-good-first-issues.mjs --detail`) vào 2026-12-07. Điểm càng cao càng đáng thử trước; xem cách tính trong [OSS Playbook](https://github.com/nguyenvanlinh14/qa-agent-portfolio/blob/main/docs/open-source-playbook.md).
 
 ## microsoft/playwright
 
@@ -20,13 +20,12 @@ Không có issue phù hợp.
 
 | Score | Issue | Title | Labels | Comments | Updated |
 |---:|---|---|---|---:|---|
-| 79 | [#881](https://github.com/grafana/k6/issues/881) | HTTP/2 server push | `good first issue` `feature` `lower prio` `new-http` `triage` | 1 | 2026-08-18 |
-| 78 | [#4412](https://github.com/grafana/k6/issues/4412) | Optimize tests run speed (especially the functional tests) | `good first issue` `tests` `hacktoberfest` `triage` `area: browser` | 5 | 2026-09-23 |
+| 78 | [#881](https://github.com/grafana/k6/issues/881) | HTTP/2 server push | `good first issue` `feature` `lower prio` `new-http` `triage` | 1 | 2026-08-18 |
+| 77 | [#4412](https://github.com/grafana/k6/issues/4412) | Optimize tests run speed (especially the functional tests) | `good first issue` `tests` `hacktoberfest` `triage` `area: browser` | 5 | 2026-09-23 |
 | 76 | [#4584](https://github.com/grafana/k6/issues/4584) | Support sigv4 to push metric to AWS managed prometheus | `good first issue` `hacktoberfest` `triage` `area: prometheusrw` | 2 | 2026-07-29 |
 | 75 | [#2764](https://github.com/grafana/k6/issues/2764) | Extend the \`metrics.TagSet\` API | `good first issue` `ux` `feature` `stale` | 4 | 2026-10-19 |
 | 70 | [#2296](https://github.com/grafana/k6/issues/2296) | a Roadmap to target higher ES standards? ES6+ ES7+ ES8+ or ES2020 ES2021+ ? | `enhancement` `help wanted` `feature` `js-compat` `stale` | 5 | 2026-10-19 |
 | 70 | [#1939](https://github.com/grafana/k6/issues/1939) | Log output as xk6 extension | `enhancement` `help wanted` `feature` `stale` | 4 | 2026-10-19 |
-| 70 | [#1210](https://github.com/grafana/k6/issues/1210) | Cookies not saved during NTLM auth negotiation | `bug` `help wanted` `refactor` `evaluation needed` `stale` | 4 | 2026-10-19 |
 
 ## grafana/k6-docs
 
@@ -47,7 +46,7 @@ Không có issue phù hợp.
 ## Top 10
 
 <details>
-<summary><b>79</b> · grafana/k6#881: HTTP/2 server push</summary>
+<summary><b>78</b> · grafana/k6#881: HTTP/2 server push</summary>
 
 [Mở issue trên GitHub](https://github.com/grafana/k6/issues/881)
 
@@ -58,7 +57,7 @@ We probably should consider properly implementing [HTTP/2 Server Push](https://e
 </details>
 
 <details>
-<summary><b>78</b> · grafana/k6#4412: Optimize tests run speed (especially the functional tests)</summary>
+<summary><b>77</b> · grafana/k6#4412: Optimize tests run speed (especially the functional tests)</summary>
 
 [Mở issue trên GitHub](https://github.com/grafana/k6/issues/4412)
 
@@ -164,19 +163,6 @@ So, my questions are... could we add new loggers support using xk6? If not, ther
 Thank you!
 
 Iván
-```
-
-</details>
-
-<details>
-<summary><b>70</b> · grafana/k6#1210: Cookies not saved during NTLM auth negotiation</summary>
-
-[Mở issue trên GitHub](https://github.com/grafana/k6/issues/1210)
-
-```text
-Looking at the [screenshot that was posted in the community forum](https://community.k6.io/t/unauthorized-with-ntlm-auth/262/10), it seems like the current way we handle NTLM authentication looses some cookies. The current implementation basically uses [`http.RoundTripper`](https://golang.org/pkg/net/http/#RoundTripper) wrappers to handle NTLM and digest authentication: https://github.com/loadimpact/k6/blob/a8d9ee9da9d621ffcb02a5d9b832f715b47e5476/lib/netext/httpext/request.go#L277-L282
-
-So this might also be something that affects the digest authentication as well... It's worth investigating and might affect how we implement https://github.com/loadimpact/k6/issues/800 as well. It might be necessary to scrap the current wrappers and write a new `http.Client` alternative that is able to han
 ```
 
 </details>
