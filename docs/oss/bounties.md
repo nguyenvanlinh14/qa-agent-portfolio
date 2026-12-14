@@ -6,7 +6,7 @@ icon: git
 
 # Paid OSS bounties
 
-Trang này được tạo tự động bởi workflow oss-scout (`scripts/find-bounties.mjs`) vào 2026-12-07. Script tìm các issue đang mở có nhãn bounty (ví dụ `💎 Bounty` của Algora, hoặc `[$250]` trong tiêu đề của Expensify), chưa ai nhận, cập nhật trong 120 ngày gần đây. Trước khi chấm điểm, script lọc độ tin cậy của repo để loại các repo "bounty farm" (repo lập ra chỉ để câu lượt attempt): chỉ giữ repo có từ 200★ trở lên, được tạo cách đây ít nhất 6 tháng, không phải fork hay repo đã archive, tên repo không chứa bounty/hunter/livefire/airdrop. Lịch sử đã trả thưởng được tra bằng số issue có nhãn `💰 Rewarded` của repo (cột Paid before; `0 ⚠` nghĩa là chưa thấy bằng chứng repo từng trả tiền). Issue có hơn 15 người attempt được tách sang mục Crowded, không xếp hạng. Điểm 0-100: tiền thưởng (tối đa 25, thang log, trần $1000), mức cạnh tranh theo số người đã /attempt hoặc mở PR (tối đa 30), độ tin cậy của repo (tối đa 25: số sao và lịch sử trả thưởng), độ mới (tối đa 10), độ phù hợp với QA automation (tối đa 10: ngôn ngữ TypeScript/JavaScript/Go/Python và từ khóa test, Playwright, e2e, CI, flaky, lint, cli), trừ điểm nếu chưa rõ số tiền, mô tả quá dài hoặc chưa rõ quy định AI. Issue đã được trả thưởng và repo cấm nội dung do AI tạo ra đã bị loại.
+Trang này được tạo tự động bởi workflow oss-scout (`scripts/find-bounties.mjs`) vào 2026-12-14. Script tìm các issue đang mở có nhãn bounty (ví dụ `💎 Bounty` của Algora, hoặc `[$250]` trong tiêu đề của Expensify), chưa ai nhận, cập nhật trong 120 ngày gần đây. Trước khi chấm điểm, script lọc độ tin cậy của repo để loại các repo "bounty farm" (repo lập ra chỉ để câu lượt attempt): chỉ giữ repo có từ 200★ trở lên, được tạo cách đây ít nhất 6 tháng, không phải fork hay repo đã archive, tên repo không chứa bounty/hunter/livefire/airdrop. Lịch sử đã trả thưởng được tra bằng số issue có nhãn `💰 Rewarded` của repo (cột Paid before; `0 ⚠` nghĩa là chưa thấy bằng chứng repo từng trả tiền). Issue có hơn 15 người attempt được tách sang mục Crowded, không xếp hạng. Điểm 0-100: tiền thưởng (tối đa 25, thang log, trần $1000), mức cạnh tranh theo số người đã /attempt hoặc mở PR (tối đa 30), độ tin cậy của repo (tối đa 25: số sao và lịch sử trả thưởng), độ mới (tối đa 10), độ phù hợp với QA automation (tối đa 10: ngôn ngữ TypeScript/JavaScript/Go/Python và từ khóa test, Playwright, e2e, CI, flaky, lint, cli), trừ điểm nếu chưa rõ số tiền, mô tả quá dài hoặc chưa rõ quy định AI. Issue đã được trả thưởng và repo cấm nội dung do AI tạo ra đã bị loại.
 
 > Lưu ý: bounty rất cạnh tranh, số tiền và số lượt attempt có thể đã đổi từ lúc tạo trang. Hãy đọc kỹ CONTRIBUTING và luật của repo trước khi làm, luôn khai báo (disclose) khi có AI hỗ trợ, và đừng spam `/attempt`. Bộ lọc chỉ giảm rủi ro, không thay thế việc tự kiểm tra repo và người ra bounty. Mục AI: `disclose` nghĩa là repo yêu cầu khai báo, `unknown` nghĩa là chưa tìm thấy quy định rõ ràng. Mục Paid before: `Upwork` nghĩa là repo trả qua Upwork (không có nhãn để đếm), `?` nghĩa là chưa tra được.
 
@@ -15,15 +15,16 @@ Trang này được tạo tự động bởi workflow oss-scout (`scripts/find-b
 | Score | $ | Issue | Title | Attempts | ★ stars | Paid before | Lang | AI | Updated |
 |---:|---:|---|---|---:|---:|---:|---|---|---|
 | 62 | $300 | [go-gitea/gitea#4898](https://github.com/go-gitea/gitea/issues/4898) | Add inline comments on commits | 10 | 60k | 5 | Go | disclose | 2026-12-01 |
-| 44 | ? | [Ikalus1988/MisakaNet#5849](https://github.com/Ikalus1988/MisakaNet/issues/5849) | \[Bounty\] Answer the 2 linked question(s) | 0 | 569 | 0 ⚠ | Python | unknown | 2026-12-05 |
 | 44 | ? | [FreezingMoon/AncientBeast#994](https://github.com/FreezingMoon/AncientBeast/issues/994) | player coded cursor sprites \[bounty: 20 XTR\] | 0 | 1.9k | 0 ⚠ | TypeScript | unknown | 2026-11-29 |
-| 38 | ? | [Ikalus1988/MisakaNet#5905](https://github.com/Ikalus1988/MisakaNet/issues/5905) | \[Bounty\] Answer the 2 linked question(s) | 1 | 569 | 0 ⚠ | Python | unknown | 2026-12-05 |
-| 37 | ? | [Ikalus1988/MisakaNet#4876](https://github.com/Ikalus1988/MisakaNet/issues/4876) | \[Bounty\]\[$0\]\[corpus\] devops 20 篇缺 verify：补一条可执行的确认，或标记失效 | 1 | 569 | 0 ⚠ | Python | unknown | 2026-11-22 |
-| 37 | ? | [Ikalus1988/MisakaNet#4874](https://github.com/Ikalus1988/MisakaNet/issues/4874) | \[Bounty\]\[$0\]\[corpus\] 48 篇 draft：每篇给一个 promote/retire 的判据 | 1 | 569 | 0 ⚠ | Python | unknown | 2026-11-22 |
-| 36 | ? | [stashapp/stash#13](https://github.com/stashapp/stash/issues/13) | Scene upload from UI | 1 | 14k | 0 ⚠ | Go | unknown | 2026-12-04 |
+| 37 | ? | [Ikalus1988/MisakaNet#4874](https://github.com/Ikalus1988/MisakaNet/issues/4874) | \[Bounty\]\[$0\]\[corpus\] 48 篇 draft：每篇给一个 promote/retire 的判据 | 1 | 569 | 0 ⚠ | Python | unknown | 2026-12-09 |
+| 37 | ? | [Ikalus1988/MisakaNet#4876](https://github.com/Ikalus1988/MisakaNet/issues/4876) | \[Bounty\]\[$0\]\[corpus\] devops 20 篇缺 verify：补一条可执行的确认，或标记失效 | 1 | 569 | 0 ⚠ | Python | unknown | 2026-12-09 |
+| 36 | ? | [ajv-validator/ajv#1745](https://github.com/ajv-validator/ajv/issues/1745) | Support $dynamicAnchor and $recursiveAnchor in any schema location (not only root) | 1 | 15k | 0 ⚠ | TypeScript | unknown | 2026-12-10 |
+| 35 | ? | [stashapp/stash#13](https://github.com/stashapp/stash/issues/13) | Scene upload from UI | 1 | 14k | 0 ⚠ | Go | unknown | 2026-12-04 |
 | 34 | ? | [shanalikhan/code-settings-sync#396](https://github.com/shanalikhan/code-settings-sync/issues/396) | Upload/Download Conflicts | 1 | 4.1k | 0 ⚠ | TypeScript | unknown | 2026-12-05 |
-| 32 | ? | [Ikalus1988/MisakaNet#1258](https://github.com/Ikalus1988/MisakaNet/issues/1258) | Start here: give your coding agent a failure memory (MCP, 60 seconds) | 1 | 569 | 0 ⚠ | Python | unknown | 2026-11-22 |
-| 22 | ? | [FreezingMoon/AncientBeast#2537](https://github.com/FreezingMoon/AncientBeast/issues/2537) | indicate selected ability when targeting \[bounty: 14 XTR\] | 4 | 1.9k | 0 ⚠ | TypeScript | unknown | 2026-11-24 |
+| 32 | ? | [Ikalus1988/MisakaNet#1258](https://github.com/Ikalus1988/MisakaNet/issues/1258) | Start here: give your coding agent a failure memory (MCP, 60 seconds) | 1 | 569 | 0 ⚠ | Python | unknown | 2026-12-09 |
+| 23 | ? | [FreezingMoon/AncientBeast#2704](https://github.com/FreezingMoon/AncientBeast/issues/2704) | Undo Move mechanic \[bounty: 222 XTR\] | 4 | 1.9k | 0 ⚠ | TypeScript | unknown | 2026-12-13 |
+| 21 | ? | [FreezingMoon/AncientBeast#2537](https://github.com/FreezingMoon/AncientBeast/issues/2537) | indicate selected ability when targeting \[bounty: 14 XTR\] | 4 | 1.9k | 0 ⚠ | TypeScript | unknown | 2026-11-24 |
+| 18 | ? | [shanalikhan/code-settings-sync#508](https://github.com/shanalikhan/code-settings-sync/issues/508) | Compare Local & Gist Settings \| Show & upload only changes  | 4 | 4.1k | 0 ⚠ | TypeScript | unknown | 2026-12-10 |
 | 18 | ? | [shanalikhan/code-settings-sync#143](https://github.com/shanalikhan/code-settings-sync/issues/143) | Considering disabled extensions | 4 | 4.1k | 0 ⚠ | TypeScript | unknown | 2026-12-05 |
 
 ## Crowded (>15 attempts)
@@ -36,8 +37,8 @@ Quá đông người, không xếp hạng (hiện 6 issue, chỉ liệt kê 6 is
 | $50 | [arakoodev/EdgeChains#290](https://github.com/arakoodev/EdgeChains/issues/290) | 65 |
 | $30 | [arakoodev/EdgeChains#273](https://github.com/arakoodev/EdgeChains/issues/273) | 64 |
 | $25 | [arakoodev/EdgeChains#279](https://github.com/arakoodev/EdgeChains/issues/279) | 42 |
-| $20 | [highlight/highlight#8032](https://github.com/highlight/highlight/issues/8032) | 64 |
-| $15 | [flydelabs/flyde#112](https://github.com/flydelabs/flyde/issues/112) | 46 |
+| $20 | [highlight/highlight#8032](https://github.com/highlight/highlight/issues/8032) | 63 |
+| $15 | [flydelabs/flyde#112](https://github.com/flydelabs/flyde/issues/112) | 49 |
 
 ## Top 10 chi tiết
 
@@ -64,76 +65,12 @@ Update: there were some attempts but they failed to make attachment management r
 </details>
 
 <details>
-<summary><b>44</b> · ? · Ikalus1988/MisakaNet#5849: \[Bounty\] Answer the 2 linked question(s)</summary>
-
-[Mở issue trên GitHub](https://github.com/Ikalus1988/MisakaNet/issues/5849)
-
-```text
-# [Bounty] `element playwright visible` — answer 2 linked question(s)
-
-## Context
-
-These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure.
-
-- #5058 — [Question] Playwright click on hidden tab-panel control
-- #5830 — [Question] Playwright selectOption timed out because the target select was inside a collaps
-
-_Shared vocabulary that grouped them: `element`, `playwr
-```
-
-</details>
-
-<details>
 <summary><b>44</b> · ? · FreezingMoon/AncientBeast#994: player coded cursor sprites \[bounty: 20 XTR\]</summary>
 
 [Mở issue trên GitHub](https://github.com/FreezingMoon/AncientBeast/issues/994)
 
 ```text
 The `interface/cursor.png` should be color coded for each player, at least the circle part.
-```
-
-</details>
-
-<details>
-<summary><b>38</b> · ? · Ikalus1988/MisakaNet#5905: \[Bounty\] Answer the 2 linked question(s)</summary>
-
-[Mở issue trên GitHub](https://github.com/Ikalus1988/MisakaNet/issues/5905)
-
-```text
-# [Bounty] `failed fetch https operation` — answer 2 linked question(s)
-
-## Context
-
-These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure.
-
-- #5882 — [Question] uv install phone-harness from PyPI times out after retries; find a safe fallback
-- #5884 — [Question] uv cannot fetch Playwright from PyPI because the index request times out
-
-_Shared vocabulary that gr
-```
-
-</details>
-
-<details>
-<summary><b>37</b> · ? · Ikalus1988/MisakaNet#4876: \[Bounty\]\[$0\]\[corpus\] devops 20 篇缺 verify：补一条可执行的确认，或标记失效</summary>
-
-[Mở issue trên GitHub](https://github.com/Ikalus1988/MisakaNet/issues/4876)
-
-```text
-## 背景
-
-359 篇已发布课程**没有 `verify` 字段**——也就是"没人写过怎么确认这条经验成立"。语料的证据分级（`evidence_level`）因此有一半是自述。本任务从最大的一批开始：`domain: devops` 里 126 篇缺 `verify`，先取**创建时间最早的 20 篇**（越老越可能已经失效）。
-
-## 范围（20 篇）
-
-- `lessons/contrib/api-rate-limit-handling.md`
-- `lessons/contrib/gfw-tls-sni-blocking-tool-layer-ineffective.md`
-- `lessons/contrib/lesson-10-microservices-latency-math.md`
-- `lessons/contrib/lesson-11-github-commit-signing.md`
-- `lessons/contrib/lesson-13-aws-lambda-microvms.md`
-- `lessons/contrib/lesson-14-api-pagination-design.md`
-- `lessons/contrib/lesson-15-cloudflare-workflows-durable.md`
-- `lessons/contrib
 ```
 
 </details>
@@ -170,7 +107,59 @@ B 组另外开了一条跟踪 issue（不是赏金）：`#4889`。把 B 组塞�
 </details>
 
 <details>
-<summary><b>36</b> · ? · stashapp/stash#13: Scene upload from UI</summary>
+<summary><b>37</b> · ? · Ikalus1988/MisakaNet#4876: \[Bounty\]\[$0\]\[corpus\] devops 20 篇缺 verify：补一条可执行的确认，或标记失效</summary>
+
+[Mở issue trên GitHub](https://github.com/Ikalus1988/MisakaNet/issues/4876)
+
+```text
+## 背景
+
+359 篇已发布课程**没有 `verify` 字段**——也就是"没人写过怎么确认这条经验成立"。语料的证据分级（`evidence_level`）因此有一半是自述。本任务从最大的一批开始：`domain: devops` 里 126 篇缺 `verify`，先取**创建时间最早的 20 篇**（越老越可能已经失效）。
+
+## 范围（20 篇）
+
+- `lessons/contrib/api-rate-limit-handling.md`
+- `lessons/contrib/gfw-tls-sni-blocking-tool-layer-ineffective.md`
+- `lessons/contrib/lesson-10-microservices-latency-math.md`
+- `lessons/contrib/lesson-11-github-commit-signing.md`
+- `lessons/contrib/lesson-13-aws-lambda-microvms.md`
+- `lessons/contrib/lesson-14-api-pagination-design.md`
+- `lessons/contrib/lesson-15-cloudflare-workflows-durable.md`
+- `lessons/contrib
+```
+
+</details>
+
+<details>
+<summary><b>36</b> · ? · ajv-validator/ajv#1745: Support $dynamicAnchor and $recursiveAnchor in any schema location (not only root)</summary>
+
+[Mở issue trên GitHub](https://github.com/ajv-validator/ajv/issues/1745)
+
+```text
+**What version of Ajv are you using? Does the issue happen if you use the latest version?**
+8.6.2, which should be the latest
+
+**Ajv options object**
+
+See https://github.com/OAI/OpenAPI-Specification/pull/2489 for a discussion on the options.
+
+**JSON Schema**
+
+The OpenAPI 3.1 schema defined here: https://github.com/OAI/OpenAPI-Specification/blob/main/schemas/v3.1/schema.json
+
+I'm not proficient enough to make this a minimal reproduction example.
+
+**Sample data**
+
+the OpenApi v3.1 webhook example here: https://github.com/OAI/OpenAPI-Specification/blob/main/examples/v3.1/webhook-example.json
+
+**
+```
+
+</details>
+
+<details>
+<summary><b>35</b> · ? · stashapp/stash#13: Scene upload from UI</summary>
 
 [Mở issue trên GitHub](https://github.com/stashapp/stash/issues/13)
 
@@ -221,7 +210,22 @@ I keep getting errors like this:
 </details>
 
 <details>
-<summary><b>22</b> · ? · FreezingMoon/AncientBeast#2537: indicate selected ability when targeting \[bounty: 14 XTR\]</summary>
+<summary><b>23</b> · ? · FreezingMoon/AncientBeast#2704: Undo Move mechanic \[bounty: 222 XTR\]</summary>
+
+[Mở issue trên GitHub](https://github.com/FreezingMoon/AncientBeast/issues/2704)
+
+```text
+As of #2701 brainstorm, there should be a feature to undo the very last action, called "Undo Move", which will replace the "Delay Turn" icon as soon as something happens if available, as they're mutually exclusive. This is usable only once per match round, at any point given, basically turning back time until before last action that was made. Ctrl+Z hotkeys to be used for it.
+
+Icon for the action:
+https://game-icons.net/1x1/delapouite/backward-time.html
+Standard icon style: no background, white foreground, 4px black stroke.
+```
+
+</details>
+
+<details>
+<summary><b>21</b> · ? · FreezingMoon/AncientBeast#2537: indicate selected ability when targeting \[bounty: 14 XTR\]</summary>
 
 [Mở issue trên GitHub](https://github.com/FreezingMoon/AncientBeast/issues/2537)
 
