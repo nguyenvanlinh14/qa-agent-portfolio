@@ -6,7 +6,7 @@ icon: git
 
 # OSS candidates
 
-Trang này được tạo tự động bởi workflow oss-scout (`scripts/find-good-first-issues.mjs --detail`) vào 2026-12-14. Điểm càng cao càng đáng thử trước; xem cách tính trong [OSS Playbook](https://github.com/nguyenvanlinh14/qa-agent-portfolio/blob/main/docs/open-source-playbook.md).
+Trang này được tạo tự động bởi workflow oss-scout (`scripts/find-good-first-issues.mjs --detail`) vào 2026-12-21. Điểm càng cao càng đáng thử trước; xem cách tính trong [OSS Playbook](https://github.com/nguyenvanlinh14/qa-agent-portfolio/blob/main/docs/open-source-playbook.md).
 
 ## microsoft/playwright
 
@@ -20,12 +20,11 @@ Không có issue phù hợp.
 
 | Score | Issue | Title | Labels | Comments | Updated |
 |---:|---|---|---|---:|---|
-| 77 | [#881](https://github.com/grafana/k6/issues/881) | HTTP/2 server push | `good first issue` `feature` `lower prio` `new-http` `triage` | 1 | 2026-08-18 |
-| 76 | [#4412](https://github.com/grafana/k6/issues/4412) | Optimize tests run speed (especially the functional tests) | `good first issue` `tests` `hacktoberfest` `triage` `area: browser` | 5 | 2026-09-23 |
-| 75 | [#4584](https://github.com/grafana/k6/issues/4584) | Support sigv4 to push metric to AWS managed prometheus | `good first issue` `hacktoberfest` `triage` `area: prometheusrw` | 2 | 2026-07-29 |
-| 74 | [#2764](https://github.com/grafana/k6/issues/2764) | Extend the \`metrics.TagSet\` API | `good first issue` `ux` `feature` `stale` | 4 | 2026-10-19 |
-| 69 | [#2296](https://github.com/grafana/k6/issues/2296) | a Roadmap to target higher ES standards? ES6+ ES7+ ES8+ or ES2020 ES2021+ ? | `enhancement` `help wanted` `feature` `js-compat` `stale` | 5 | 2026-10-19 |
-| 69 | [#1939](https://github.com/grafana/k6/issues/1939) | Log output as xk6 extension | `enhancement` `help wanted` `feature` `stale` | 4 | 2026-10-19 |
+| 76 | [#881](https://github.com/grafana/k6/issues/881) | HTTP/2 server push | `good first issue` `feature` `lower prio` `new-http` `triage` | 1 | 2026-08-18 |
+| 75 | [#4412](https://github.com/grafana/k6/issues/4412) | Optimize tests run speed (especially the functional tests) | `good first issue` `tests` `hacktoberfest` `triage` `area: browser` | 5 | 2026-09-23 |
+| 74 | [#4584](https://github.com/grafana/k6/issues/4584) | Support sigv4 to push metric to AWS managed prometheus | `good first issue` `hacktoberfest` `triage` `area: prometheusrw` | 2 | 2026-07-29 |
+| 73 | [#2764](https://github.com/grafana/k6/issues/2764) | Extend the \`metrics.TagSet\` API | `good first issue` `ux` `feature` `stale` | 4 | 2026-10-19 |
+| 68 | [#2296](https://github.com/grafana/k6/issues/2296) | a Roadmap to target higher ES standards? ES6+ ES7+ ES8+ or ES2020 ES2021+ ? | `enhancement` `help wanted` `feature` `js-compat` `stale` | 5 | 2026-10-19 |
 
 ## grafana/k6-docs
 
@@ -46,7 +45,7 @@ Không có issue phù hợp.
 ## Top 10
 
 <details>
-<summary><b>77</b> · grafana/k6#881: HTTP/2 server push</summary>
+<summary><b>76</b> · grafana/k6#881: HTTP/2 server push</summary>
 
 [Mở issue trên GitHub](https://github.com/grafana/k6/issues/881)
 
@@ -57,7 +56,7 @@ We probably should consider properly implementing [HTTP/2 Server Push](https://e
 </details>
 
 <details>
-<summary><b>76</b> · grafana/k6#4412: Optimize tests run speed (especially the functional tests)</summary>
+<summary><b>75</b> · grafana/k6#4412: Optimize tests run speed (especially the functional tests)</summary>
 
 [Mở issue trên GitHub](https://github.com/grafana/k6/issues/4412)
 
@@ -86,7 +85,7 @@ TestWaitForFrameNa
 </details>
 
 <details>
-<summary><b>75</b> · grafana/k6#4584: Support sigv4 to push metric to AWS managed prometheus</summary>
+<summary><b>74</b> · grafana/k6#4584: Support sigv4 to push metric to AWS managed prometheus</summary>
 
 [Mở issue trên GitHub](https://github.com/grafana/k6/issues/4584)
 
@@ -99,7 +98,7 @@ https://prometheus.io/docs/prometheus/latest/configuration/configuration/#remote
 </details>
 
 <details>
-<summary><b>74</b> · grafana/k6#2764: Extend the \`metrics.TagSet\` API</summary>
+<summary><b>73</b> · grafana/k6#2764: Extend the \`metrics.TagSet\` API</summary>
 
 [Mở issue trên GitHub](https://github.com/grafana/k6/issues/2764)
 
@@ -122,7 +121,7 @@ Also, it seems like it
 </details>
 
 <details>
-<summary><b>69</b> · grafana/k6#2296: a Roadmap to target higher ES standards? ES6+ ES7+ ES8+ or ES2020 ES2021+ ?</summary>
+<summary><b>68</b> · grafana/k6#2296: a Roadmap to target higher ES standards? ES6+ ES7+ ES8+ or ES2020 ES2021+ ?</summary>
 
 [Mở issue trên GitHub](https://github.com/grafana/k6/issues/2296)
 
@@ -140,29 +139,6 @@ wonder what JS engine is builtin this `k6` tool?  can that bump version to targe
 many things like `URL`, `URLSearchParams` have been builtin Node.js for years;
 
 and have to i
-```
-
-</details>
-
-<details>
-<summary><b>69</b> · grafana/k6#1939: Log output as xk6 extension</summary>
-
-[Mở issue trên GitHub](https://github.com/grafana/k6/issues/1939)
-
-```text
-I was reading about xk6 extension and this amazing way to provide new features to k6.
-
-I have reviewed the code for https://github.com/li-zhixin/xk6-influxdbv2 and I was wondering if there is a similar options to extend the log support.
-
-In fact, yesterday I have sent the PR (https://github.com/k6io/k6/pull/1938) to extend the log support for k6, but I think I would be nice to add this feature with a xk6 extension.
-
-Checking the k6 code in https://github.com/k6io/k6/tree/master/log, I have not seen any option to extend the logger support.
-
-So, my questions are... could we add new loggers support using xk6? If not, there is a plan to provide this support?
-
-Thank you!
-
-Iván
 ```
 
 </details>
