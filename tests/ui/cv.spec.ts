@@ -1,5 +1,6 @@
 import { test, expect } from '../fixtures';
 import {
+  AVAILABILITY,
   CV_PRINT,
   EMAIL_PATTERN,
   FAKE_PHONE_NUMBERS,
@@ -37,6 +38,15 @@ test.describe('CV page', () => {
   test('@regression the printed CV prints its chip and card backgrounds', async ({ cvPage }) => {
     await cvPage.emulatePrint();
     await expect(cvPage.skill('TypeScript')).toHaveCSS('print-color-adjust', CV_PRINT.colorAdjust);
+  });
+
+  test('@regression CV states the part-time availability', async ({ cvPage }) => {
+    await expect(cvPage.availability).toContainText(AVAILABILITY);
+  });
+
+  test('@regression CV contact does not link to the disabled Discussions tab', async ({ cvPage }) => {
+    await expect(cvPage.contact.getByRole('link', { name: /issue/i })).toBeVisible();
+    await expect(cvPage.contact.getByRole('link', { name: /discussion/i })).toHaveCount(0);
   });
 
   test('@regression CV links to the LinkedIn profile', async ({ cvPage }) => {

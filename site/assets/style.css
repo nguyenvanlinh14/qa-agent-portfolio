@@ -337,6 +337,13 @@ h2 small.lang {
 .tile small { position: relative; color: var(--muted); font-size: 0.86rem; line-height: 1.4; }
 
 /* ---------- services ---------- */
+.hire {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 28px;
+  margin-bottom: 24px; padding: 22px 26px; background: var(--surface); border: 1px solid var(--accent); border-radius: 18px;
+}
+.hire > div { flex: 1 1 420px; min-width: 0; }
+.hire b { font-size: 1.25rem; }
+.hire p { margin: 6px 0 0; color: var(--muted); font-size: 0.95rem; }
 .tiles.services { margin-bottom: 36px; }
 .tile.service { gap: 6px; padding: 26px 22px 22px; }
 .tile.service .big { width: 72px; height: 72px; margin-bottom: 14px; }

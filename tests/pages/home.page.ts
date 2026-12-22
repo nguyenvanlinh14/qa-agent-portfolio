@@ -29,6 +29,8 @@ export class HomePage extends BasePage {
   readonly serviceTiles: Locator;
   readonly workCta: Locator;
   readonly githubCta: Locator;
+  readonly availability: Locator;
+  readonly hireCta: Locator;
   readonly footerLinkedIn: Locator;
   readonly workflowSection: Locator;
   readonly workflowHeading: Locator;
@@ -74,6 +76,8 @@ export class HomePage extends BasePage {
     this.serviceTiles = page.getByTestId('service-tile');
     this.workCta = page.getByTestId('cta-work');
     this.githubCta = page.getByTestId('cta-github');
+    this.availability = page.getByTestId('availability');
+    this.hireCta = page.getByTestId('cta-hire');
     this.footerLinkedIn = page.getByRole('contentinfo').getByRole('link', { name: 'LinkedIn' });
     this.workflowSection = page.getByTestId('agent-workflow');
     this.workflowHeading = this.workflowSection.getByRole('heading', { level: 2, name: 'Agents in production' });

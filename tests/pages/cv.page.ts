@@ -6,6 +6,7 @@ export class CvPage extends BasePage {
 
   readonly cv: Locator;
   readonly summary: Locator;
+  readonly availability: Locator;
   readonly profile: Locator;
   readonly experience: Locator;
   readonly roles: Locator;
@@ -24,6 +25,7 @@ export class CvPage extends BasePage {
     super(page);
     this.cv = page.getByTestId('cv');
     this.summary = page.getByTestId('cv-summary');
+    this.availability = page.getByTestId('cv-availability');
     this.profile = page.getByTestId('cv-profile');
     this.experience = page.getByTestId('cv-experience');
     this.roles = page.getByTestId('cv-role');
