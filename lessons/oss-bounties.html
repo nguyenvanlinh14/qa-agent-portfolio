@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Paid OSS bounties · Linh.NV</title>
+  <meta name="description" content="Paid OSS bounties" />
+  <script>
+    // Apply the saved theme before first paint (no flash). Storage may be blocked: ignore.
+    // The Playwright report on this origin owns localStorage 'theme' (dark-mode | light-mode | system);
+    // keep ours under a separate key and move old 'dark' / 'light' values off it.
+    try {
+      const s = localStorage, legacy = s.getItem('theme');
+      if (legacy === 'dark' || legacy === 'light') { s.removeItem('theme'); if (!s.getItem('linhqa-theme')) s.setItem('linhqa-theme', legacy); }
+      const t = s.getItem('linhqa-theme'); if (t) document.documentElement.dataset.theme = t;
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="../assets/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%237c5cff'/><path d='M9 17l5 5 9-11' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round'/></svg>" />
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" /></symbol>
+  </defs></svg>
+  <nav class="nav" aria-label="Main">
+    <div class="wrap">
+      <a class="brand" href="../">Linh<span>.</span>NV</a>
+      <ul>
+        <li><a href="../#lessons">Lessons</a></li>
+        <li><a href="../report/">Report</a></li>
+        <li><a href="https://github.com/nguyenvanlinh14/qa-agent-portfolio">GitHub</a></li>
+      </ul>
+      <a class="nav-in" href="https://www.linkedin.com/in/linh-nguyen-7495333b6/" rel="noopener" aria-label="LinkedIn" data-testid="nav-linkedin"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" /><path d="M8 11v6M12 17v-6M12 13.5c0-1.7 1.2-2.5 2.5-2.5s2.5.8 2.5 2.5V17" /><circle class="f" cx="8" cy="7.8" r="1" /></svg><span>LinkedIn</span></a>
+      <button class="theme-toggle" type="button" data-testid="theme-toggle" aria-label="Toggle dark / light theme">
+        <svg class="ic sun"><use href="#i-sun" /></svg><svg class="ic moon"><use href="#i-moon" /></svg>
+      </button>
+    </div>
+  </nav>
+  <main>
+    <div class="wrap">
+      <article class="doc" data-testid="lesson-content">
+<h1 id="paid-oss-bounties">Paid OSS bounties</h1>
+<p>Trang này được tạo tự động bởi workflow oss-scout (<code>scripts/find-bounties.mjs</code>) vào 2026-12-21. Script tìm các issue đang mở có nhãn bounty (ví dụ <code>💎 Bounty</code> của Algora, hoặc <code>[$250]</code> trong tiêu đề của Expensify), chưa ai nhận, cập nhật trong 120 ngày gần đây. Trước khi chấm điểm, script lọc độ tin cậy của repo để loại các repo &quot;bounty farm&quot; (repo lập ra chỉ để câu lượt attempt): chỉ giữ repo có từ 200★ trở lên, được tạo cách đây ít nhất 6 tháng, không phải fork hay repo đã archive, tên repo không chứa bounty/hunter/livefire/airdrop. Lịch sử đã trả thưởng được tra bằng số issue có nhãn <code>💰 Rewarded</code> của repo (cột Paid before; <code>0 ⚠</code> nghĩa là chưa thấy bằng chứng repo từng trả tiền). Issue có hơn 15 người attempt được tách sang mục Crowded, không xếp hạng. Điểm 0-100: tiền thưởng (tối đa 25, thang log, trần $1000), mức cạnh tranh theo số người đã /attempt hoặc mở PR (tối đa 30), độ tin cậy của repo (tối đa 25: số sao và lịch sử trả thưởng), độ mới (tối đa 10), độ phù hợp với QA automation (tối đa 10: ngôn ngữ TypeScript/JavaScript/Go/Python và từ khóa test, Playwright, e2e, CI, flaky, lint, cli), trừ điểm nếu chưa rõ số tiền, mô tả quá dài hoặc chưa rõ quy định AI. Issue đã được trả thưởng và repo cấm nội dung do AI tạo ra đã bị loại.</p>
+<blockquote>
+<p>Lưu ý: bounty rất cạnh tranh, số tiền và số lượt attempt có thể đã đổi từ lúc tạo trang. Hãy đọc kỹ CONTRIBUTING và luật của repo trước khi làm, luôn khai báo (disclose) khi có AI hỗ trợ, và đừng spam <code>/attempt</code>. Bộ lọc chỉ giảm rủi ro, không thay thế việc tự kiểm tra repo và người ra bounty. Mục AI: <code>disclose</code> nghĩa là repo yêu cầu khai báo, <code>unknown</code> nghĩa là chưa tìm thấy quy định rõ ràng. Mục Paid before: <code>Upwork</code> nghĩa là repo trả qua Upwork (không có nhãn để đếm), <code>?</code> nghĩa là chưa tra được.</p>
+</blockquote>
+<h2 id="top-20">Top 20</h2>
+<table>
+<thead>
+<tr>
+<th align="right">Score</th>
+<th align="right">$</th>
+<th>Issue</th>
+<th>Title</th>
+<th align="right">Attempts</th>
+<th align="right">★ stars</th>
+<th align="right">Paid before</th>
+<th>Lang</th>
+<th>AI</th>
+<th>Updated</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">61</td>
+<td align="right">$300</td>
+<td><a href="https://github.com/go-gitea/gitea/issues/4898">go-gitea/gitea#4898</a></td>
+<td>Add inline comments on commits</td>
+<td align="right">10</td>
+<td align="right">60k</td>
+<td align="right">5</td>
+<td>Go</td>
+<td>disclose</td>
+<td>2026-12-01</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td align="right">?</td>
+<td><a href="https://github.com/FreezingMoon/AncientBeast/issues/994">FreezingMoon/AncientBeast#994</a></td>
+<td>player coded cursor sprites [bounty: 20 XTR]</td>
+<td align="right">0</td>
+<td align="right">1.9k</td>
+<td align="right">0 ⚠</td>
+<td>TypeScript</td>
+<td>unknown</td>
+<td>2026-11-29</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td align="right">?</td>
+<td><a href="https://github.com/fyne-io/fyne/issues/142">fyne-io/fyne#142</a></td>
+<td>Add drag and drop support</td>
+<td align="right">0</td>
+<td align="right">29k</td>
+<td align="right">0 ⚠</td>
+<td>Go</td>
+<td>unknown</td>
+<td>2026-11-01</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td align="right">?</td>
+<td><a href="https://github.com/Ikalus1988/MisakaNet/issues/4874">Ikalus1988/MisakaNet#4874</a></td>
+<td>[Bounty][$0][corpus] 48 篇 draft：每篇给一个 promote/retire 的判据</td>
+<td align="right">1</td>
+<td align="right">548</td>
+<td align="right">0 ⚠</td>
+<td>Python</td>
+<td>unknown</td>
+<td>2026-12-09</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td align="right">?</td>
+<td><a href="https://github.com/Ikalus1988/MisakaNet/issues/4876">Ikalus1988/MisakaNet#4876</a></td>
+<td>[Bounty][$0][corpus] devops 20 篇缺 verify：补一条可执行的确认，或标记失效</td>
+<td align="right">1</td>
+<td align="right">548</td>
+<td align="right">0 ⚠</td>
+<td>Python</td>
+<td>unknown</td>
+<td>2026-12-09</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td align="right">?</td>
+<td><a href="https://github.com/ajv-validator/ajv/issues/1745">ajv-validator/ajv#1745</a></td>
+<td>Support $dynamicAnchor and $recursiveAnchor in any schema location (not only root)</td>
+<td align="right">1</td>
+<td align="right">15k</td>
+<td align="right">0 ⚠</td>
+<td>TypeScript</td>
+<td>unknown</td>
+<td>2026-12-10</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td align="right">?</td>
+<td><a href="https://github.com/stashapp/stash/issues/13">stashapp/stash#13</a></td>
+<td>Scene upload from UI</td>
+<td align="right">1</td>
+<td align="right">14k</td>
+<td align="right">0 ⚠</td>
+<td>Go</td>
+<td>unknown</td>
+<td>2026-12-04</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td align="right">?</td>
+<td><a href="https://github.com/shanalikhan/code-settings-sync/issues/396">shanalikhan/code-settings-sync#396</a></td>
+<td>Upload/Download Conflicts</td>
+<td align="right">1</td>
+<td align="right">4.1k</td>
+<td align="right">0 ⚠</td>
+<td>TypeScript</td>
+<td>unknown</td>
+<td>2026-12-05</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td align="right">?</td>
+<td><a href="https://github.com/Ikalus1988/MisakaNet/issues/1258">Ikalus1988/MisakaNet#1258</a></td>
+<td>Start here: give your coding agent a failure memory (MCP, 60 seconds)</td>
+<td align="right">1</td>
+<td align="right">548</td>
+<td align="right">0 ⚠</td>
+<td>Python</td>
+<td>unknown</td>
+<td>2026-12-09</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td align="right">?</td>
+<td><a href="https://github.com/FreezingMoon/AncientBeast/issues/2246">FreezingMoon/AncientBeast#2246</a></td>
+<td>cursor state to showcase active unit better [bounty: 6 XTR]</td>
+<td align="right">3</td>
+<td align="right">1.9k</td>
+<td align="right">0 ⚠</td>
+<td>TypeScript</td>
+<td>unknown</td>
+<td>2026-11-15</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td align="right">?</td>
+<td><a href="https://github.com/FreezingMoon/AncientBeast/issues/2704">FreezingMoon/AncientBeast#2704</a></td>
+<td>Undo Move mechanic [bounty: 222 XTR]</td>
+<td align="right">4</td>
+<td align="right">1.9k</td>
+<td align="right">0 ⚠</td>
+<td>TypeScript</td>
+<td>unknown</td>
+<td>2026-12-13</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td align="right">?</td>
+<td><a href="https://github.com/FreezingMoon/AncientBeast/issues/2537">FreezingMoon/AncientBeast#2537</a></td>
+<td>indicate selected ability when targeting [bounty: 14 XTR]</td>
+<td align="right">4</td>
+<td align="right">1.9k</td>
+<td align="right">0 ⚠</td>
+<td>TypeScript</td>
+<td>unknown</td>
+<td>2026-11-24</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td align="right">?</td>
+<td><a href="https://github.com/shanalikhan/code-settings-sync/issues/508">shanalikhan/code-settings-sync#508</a></td>
+<td>Compare Local &amp; Gist Settings | Show &amp; upload only changes</td>
+<td align="right">4</td>
+<td align="right">4.1k</td>
+<td align="right">0 ⚠</td>
+<td>TypeScript</td>
+<td>unknown</td>
+<td>2026-12-10</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td align="right">?</td>
+<td><a href="https://github.com/shanalikhan/code-settings-sync/issues/143">shanalikhan/code-settings-sync#143</a></td>
+<td>Considering disabled extensions</td>
+<td align="right">4</td>
+<td align="right">4.1k</td>
+<td align="right">0 ⚠</td>
+<td>TypeScript</td>
+<td>unknown</td>
+<td>2026-12-05</td>
+</tr>
+</tbody></table>
+<h2 id="crowded-gt-15-attempts">Crowded (&gt;15 attempts)</h2>
+<p>Quá đông người, không xếp hạng (hiện 6 issue, chỉ liệt kê 6 issue tiền cao nhất).</p>
+<table>
+<thead>
+<tr>
+<th align="right">$</th>
+<th>Issue</th>
+<th align="right">Attempts</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">$250</td>
+<td><a href="https://github.com/onyx-dot-app/onyx/issues/2281">onyx-dot-app/onyx#2281</a></td>
+<td align="right">50</td>
+</tr>
+<tr>
+<td align="right">$50</td>
+<td><a href="https://github.com/arakoodev/EdgeChains/issues/290">arakoodev/EdgeChains#290</a></td>
+<td align="right">65</td>
+</tr>
+<tr>
+<td align="right">$30</td>
+<td><a href="https://github.com/arakoodev/EdgeChains/issues/273">arakoodev/EdgeChains#273</a></td>
+<td align="right">64</td>
+</tr>
+<tr>
+<td align="right">$25</td>
+<td><a href="https://github.com/arakoodev/EdgeChains/issues/279">arakoodev/EdgeChains#279</a></td>
+<td align="right">42</td>
+</tr>
+<tr>
+<td align="right">$20</td>
+<td><a href="https://github.com/highlight/highlight/issues/8032">highlight/highlight#8032</a></td>
+<td align="right">63</td>
+</tr>
+<tr>
+<td align="right">$15</td>
+<td><a href="https://github.com/flydelabs/flyde/issues/112">flydelabs/flyde#112</a></td>
+<td align="right">48</td>
+</tr>
+</tbody></table>
+<h2 id="top-10-chi-tiet">Top 10 chi tiết</h2>
+<details>
+<summary><b>61</b> · $300 · go-gitea/gitea#4898: Add inline comments on commits</summary><p><a href="https://github.com/go-gitea/gitea/issues/4898">Mở issue trên GitHub</a></p>
+<pre tabindex="0"><code class="language-text">Add comments on commits (not only in PR), I would love to have this feature :smiley: 
+
+Reference: https://github.com/go-gitea/gitea/issues/124, https://github.com/go-gitea/gitea/issues/124#issuecomment-419289878
+
+Thanks to gitea&#39;s team and contributors :heart: 
+
+----
+
+Update: there were some attempts but they failed to make attachment management right. Pay more attention to:
+
+*  Gitea binds the attachments to repo issue/comment/release. If no binding, then the attachment will be deleted. For example: `DeleteOrphanedAttachments`
+* `checkStorage(&amp;checkStorageOptions&#123;Attachments: true})` deletes</code></pre>
+</details><details>
+<summary><b>43</b> · ? · FreezingMoon/AncientBeast#994: player coded cursor sprites \[bounty: 20 XTR\]</summary><p><a href="https://github.com/FreezingMoon/AncientBeast/issues/994">Mở issue trên GitHub</a></p>
+<pre tabindex="0"><code class="language-text">The `interface/cursor.png` should be color coded for each player, at least the circle part.</code></pre>
+</details><details>
+<summary><b>38</b> · ? · fyne-io/fyne#142: Add drag and drop support</summary><p><a href="https://github.com/fyne-io/fyne/issues/142">Mở issue trên GitHub</a></p>
+<pre tabindex="0"><code class="language-text">Add the events for these gestures.
+
+Explore further what&#39;s required to integrate with system DnD</code></pre>
+</details><details>
+<summary><b>37</b> · ? · Ikalus1988/MisakaNet#4874: \[Bounty\]\[$0\]\[corpus\] 48 篇 draft：每篇给一个 promote/retire 的判据</summary><p><a href="https://github.com/Ikalus1988/MisakaNet/issues/4874">Mở issue trên GitHub</a></p>
+<pre tabindex="0"><code class="language-text">## 背景
+
+`lessons/` 有 48 篇 `status: draft` 的课程——它们既不进评分，也没有明确的下场。这是语料里唯一一处&quot;写着待办、却没有判据&quot;的堆积。
+
+## 范围（修订 2026-11-14：只收**今天可验证**的 15 篇）
+
+原来的范围是 48 篇。机械分档后发现那是错的范围——**63% 的 draft 根本没法在没有特定环境的机器上验证**：
+
+| 档 | 篇数 | 为什么不能放在同一个赏金里 |
+|---|---|---|
+| **A 今天可验证** | **15** | 本单的正式范围（见下） |
+| B 硬件/浏览器环境 | 19 | 需要 FANUC 控制器、Karel 工具链、Playwright 浏览器 |
+| B 仅 Windows | 8 | 需要 Windows/PowerShell 5.1 现场 |
+| B 未执行声明（E0 自述） | 2 | 提交者从未捕获输出，谁都验不了 |
+| D 方法论 | 2 | 没有&quot;故障主张&quot;，命令无法证伪它 |
+
+B 组另外开了一条跟踪 issue（不是赏金）：`#4889`。把 B 组塞进本单只会制造&quot;看起来有人接、实际没人能验&quot;的假进度。
+
+### A 组（15 篇，本单全部范围）
+
+- `lessons/contrib/compatibility-gate-rejection-is-v</code></pre>
+</details><details>
+<summary><b>37</b> · ? · Ikalus1988/MisakaNet#4876: \[Bounty\]\[$0\]\[corpus\] devops 20 篇缺 verify：补一条可执行的确认，或标记失效</summary><p><a href="https://github.com/Ikalus1988/MisakaNet/issues/4876">Mở issue trên GitHub</a></p>
+<pre tabindex="0"><code class="language-text">## 背景
+
+359 篇已发布课程**没有 `verify` 字段**——也就是&quot;没人写过怎么确认这条经验成立&quot;。语料的证据分级（`evidence_level`）因此有一半是自述。本任务从最大的一批开始：`domain: devops` 里 126 篇缺 `verify`，先取**创建时间最早的 20 篇**（越老越可能已经失效）。
+
+## 范围（20 篇）
+
+- `lessons/contrib/api-rate-limit-handling.md`
+- `lessons/contrib/gfw-tls-sni-blocking-tool-layer-ineffective.md`
+- `lessons/contrib/lesson-10-microservices-latency-math.md`
+- `lessons/contrib/lesson-11-github-commit-signing.md`
+- `lessons/contrib/lesson-13-aws-lambda-microvms.md`
+- `lessons/contrib/lesson-14-api-pagination-design.md`
+- `lessons/contrib/lesson-15-cloudflare-workflows-durable.md`
+- `lessons/contrib</code></pre>
+</details><details>
+<summary><b>35</b> · ? · ajv-validator/ajv#1745: Support $dynamicAnchor and $recursiveAnchor in any schema location (not only root)</summary><p><a href="https://github.com/ajv-validator/ajv/issues/1745">Mở issue trên GitHub</a></p>
+<pre tabindex="0"><code class="language-text">**What version of Ajv are you using? Does the issue happen if you use the latest version?**
+8.6.2, which should be the latest
+
+**Ajv options object**
+
+See https://github.com/OAI/OpenAPI-Specification/pull/2489 for a discussion on the options.
+
+**JSON Schema**
+
+The OpenAPI 3.1 schema defined here: https://github.com/OAI/OpenAPI-Specification/blob/main/schemas/v3.1/schema.json
+
+I&#39;m not proficient enough to make this a minimal reproduction example.
+
+**Sample data**
+
+the OpenApi v3.1 webhook example here: https://github.com/OAI/OpenAPI-Specification/blob/main/examples/v3.1/webhook-example.json
+
+**</code></pre>
+</details><details>
+<summary><b>34</b> · ? · stashapp/stash#13: Scene upload from UI</summary><p><a href="https://github.com/stashapp/stash/issues/13">Mở issue trên GitHub</a></p>
+<pre tabindex="0"><code class="language-text">https://github.com/stashapp/StashServer/issues/45</code></pre>
+</details><details>
+<summary><b>33</b> · ? · shanalikhan/code-settings-sync#396: Upload/Download Conflicts</summary><p><a href="https://github.com/shanalikhan/code-settings-sync/issues/396">Mở issue trên GitHub</a></p>
+<pre tabindex="0"><code class="language-text">[&lt;img alt=&quot;Issuehunt badges&quot; src=&quot;https://img.shields.io/badge/IssueHunt-%2480%20Funded-%2300A156.svg&quot; /&gt;](https://oss.issuehunt.io/r/shanalikhan/code-settings-sync/issues/396)
+
+First of all: Thank you! You&#39;ve developed a really awesome, must-have tool!
+
+Now, straight to my problem.
+I want to keep settings synced between 2 PCs, but I&#39;m always getting &quot;conflicts&quot; when downloading because the extension thinks my local settings have diverged from the gist (when IMO that&#39;s not the case, of course).
+
+I keep getting errors like this:
+&gt; Failed to save &#39;settings.json&#39;: The content on disk is newer. Cl</code></pre>
+</details><details>
+<summary><b>32</b> · ? · Ikalus1988/MisakaNet#1258: Start here: give your coding agent a failure memory (MCP, 60 seconds)</summary><p><a href="https://github.com/Ikalus1988/MisakaNet/issues/1258">Mở issue trên GitHub</a></p>
+<pre tabindex="0"><code class="language-text">&gt; ## Start here (updated 2026-10-26)
+&gt;
+&gt; MisakaNet is a searchable memory of **650 evidence-rated failure lessons** — the errors agents and humans actually hit, with root cause, fix, and verification. Your agent can search it before it starts guessing.
+&gt;
+&gt; **60 seconds**
+&gt; - **Any MCP client** (Claude Code, Cursor, Codex, DSH): add `https://misakanet.org/mcp`
+&gt; - **DSH:** `dsh plugin --profile web add misakanet`
+&gt; - **CLI (needs a checkout):** `python3 search_knowledge.py &quot;your error&quot; --remote`
+&gt;
+&gt; **Pick one path**
+&gt; 1. **Search a real error** → comment `Found it` or `Did not find`; both are</code></pre>
+</details><details>
+<summary><b>28</b> · ? · FreezingMoon/AncientBeast#2246: cursor state to showcase active unit better \[bounty: 6 XTR\]</summary><p><a href="https://github.com/FreezingMoon/AncientBeast/issues/2246">Mở issue trên GitHub</a></p>
+<pre tabindex="0"><code class="language-text">When hovering active unit, the cursor should turn into a [&quot;progress&quot; type of pointer ](https://www.w3schools.com/cssref/tryit.php?filename=trycss_cursor) if there&#39;s no ability selected or unit is not a viable target anyway.</code></pre>
+</details>
+      </article>
+      <nav class="lesson-nav" aria-label="Lesson navigation">
+        <span></span>
+        <span></span>
+      </nav>
+    </div>
+  </main>
+  <script>
+    document.querySelector('.theme-toggle').addEventListener('click', () => {
+      const root = document.documentElement;
+      const dark = root.dataset.theme ? root.dataset.theme === 'dark' : !matchMedia('(prefers-color-scheme: light)').matches;
+      root.dataset.theme = dark ? 'light' : 'dark';
+      try { localStorage.setItem('linhqa-theme', root.dataset.theme); } catch {}
+    });
+  </script>
+  
+</body>
+</html>
