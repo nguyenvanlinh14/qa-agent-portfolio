@@ -1,5 +1,5 @@
 import { test, expect } from '../fixtures';
-import { REPORT_THEME_KEY, SITE_THEME_KEY, BLUEPRINT_STYLE, GITHUB_PROFILE_URL, ISO_LAYERS, LANE_NAMES, LINKEDIN_PROFILE_URL, DEMO_FIXED_FIGURES, DEMO_STAT_LABELS, DEMO_STATS_NOTE, PROJECT_ONLY_DETAILS, WORKFLOW_NAMES, loadContributions } from '../data';
+import { AVAILABILITY, REPORT_THEME_KEY, SITE_THEME_KEY, BLUEPRINT_STYLE, GITHUB_PROFILE_URL, ISO_LAYERS, LANE_NAMES, LINKEDIN_PROFILE_URL, DEMO_FIXED_FIGURES, DEMO_STAT_LABELS, DEMO_STATS_NOTE, PROJECT_ONLY_DETAILS, WORKFLOW_NAMES, loadContributions } from '../data';
 
 const contributions = loadContributions();
 
@@ -140,6 +140,14 @@ test.describe('Portfolio home', () => {
         /^https:\/\/github\.com\/nguyenvanlinh14\/qa-agent-portfolio\/(tree|blob)\/main\//,
       );
     }
+  });
+
+  test('@regression services states the part-time availability', async ({ homePage }) => {
+    await expect(homePage.availability).toContainText(AVAILABILITY);
+  });
+
+  test('@smoke hire button points to the LinkedIn profile', async ({ homePage }) => {
+    await expect(homePage.hireCta).toHaveAttribute('href', LINKEDIN_PROFILE_URL);
   });
 
   test('@regression services GitHub button points to the profile', async ({ homePage }) => {

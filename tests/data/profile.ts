@@ -2,6 +2,9 @@
 export const GITHUB_PROFILE_URL = 'https://github.com/nguyenvanlinh14';
 export const LINKEDIN_PROFILE_URL = 'https://www.linkedin.com/in/linh-nguyen-7495333b6/';
 
+/** Working window offered to clients, shown on the home page and the CV. */
+export const AVAILABILITY = '19:00–24:00 GMT+7 (12:00–17:00 UTC)';
+
 /** The CV lists at least this many roles in its Experience section. */
 export const MIN_CV_ROLES = 3;
 
