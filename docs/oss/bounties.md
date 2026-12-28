@@ -6,7 +6,7 @@ icon: git
 
 # Paid OSS bounties
 
-Trang này được tạo tự động bởi workflow oss-scout (`scripts/find-bounties.mjs`) vào 2026-12-21. Script tìm các issue đang mở có nhãn bounty (ví dụ `💎 Bounty` của Algora, hoặc `[$250]` trong tiêu đề của Expensify), chưa ai nhận, cập nhật trong 120 ngày gần đây. Trước khi chấm điểm, script lọc độ tin cậy của repo để loại các repo "bounty farm" (repo lập ra chỉ để câu lượt attempt): chỉ giữ repo có từ 200★ trở lên, được tạo cách đây ít nhất 6 tháng, không phải fork hay repo đã archive, tên repo không chứa bounty/hunter/livefire/airdrop. Lịch sử đã trả thưởng được tra bằng số issue có nhãn `💰 Rewarded` của repo (cột Paid before; `0 ⚠` nghĩa là chưa thấy bằng chứng repo từng trả tiền). Issue có hơn 15 người attempt được tách sang mục Crowded, không xếp hạng. Điểm 0-100: tiền thưởng (tối đa 25, thang log, trần $1000), mức cạnh tranh theo số người đã /attempt hoặc mở PR (tối đa 30), độ tin cậy của repo (tối đa 25: số sao và lịch sử trả thưởng), độ mới (tối đa 10), độ phù hợp với QA automation (tối đa 10: ngôn ngữ TypeScript/JavaScript/Go/Python và từ khóa test, Playwright, e2e, CI, flaky, lint, cli), trừ điểm nếu chưa rõ số tiền, mô tả quá dài hoặc chưa rõ quy định AI. Issue đã được trả thưởng và repo cấm nội dung do AI tạo ra đã bị loại.
+Trang này được tạo tự động bởi workflow oss-scout (`scripts/find-bounties.mjs`) vào 2026-12-28. Script tìm các issue đang mở có nhãn bounty (ví dụ `💎 Bounty` của Algora, hoặc `[$250]` trong tiêu đề của Expensify), chưa ai nhận, cập nhật trong 120 ngày gần đây. Trước khi chấm điểm, script lọc độ tin cậy của repo để loại các repo "bounty farm" (repo lập ra chỉ để câu lượt attempt): chỉ giữ repo có từ 200★ trở lên, được tạo cách đây ít nhất 6 tháng, không phải fork hay repo đã archive, tên repo không chứa bounty/hunter/livefire/airdrop. Lịch sử đã trả thưởng được tra bằng số issue có nhãn `💰 Rewarded` của repo (cột Paid before; `0 ⚠` nghĩa là chưa thấy bằng chứng repo từng trả tiền). Issue có hơn 15 người attempt được tách sang mục Crowded, không xếp hạng. Điểm 0-100: tiền thưởng (tối đa 25, thang log, trần $1000), mức cạnh tranh theo số người đã /attempt hoặc mở PR (tối đa 30), độ tin cậy của repo (tối đa 25: số sao và lịch sử trả thưởng), độ mới (tối đa 10), độ phù hợp với QA automation (tối đa 10: ngôn ngữ TypeScript/JavaScript/Go/Python và từ khóa test, Playwright, e2e, CI, flaky, lint, cli), trừ điểm nếu chưa rõ số tiền, mô tả quá dài hoặc chưa rõ quy định AI. Issue đã được trả thưởng và repo cấm nội dung do AI tạo ra đã bị loại.
 
 > Lưu ý: bounty rất cạnh tranh, số tiền và số lượt attempt có thể đã đổi từ lúc tạo trang. Hãy đọc kỹ CONTRIBUTING và luật của repo trước khi làm, luôn khai báo (disclose) khi có AI hỗ trợ, và đừng spam `/attempt`. Bộ lọc chỉ giảm rủi ro, không thay thế việc tự kiểm tra repo và người ra bounty. Mục AI: `disclose` nghĩa là repo yêu cầu khai báo, `unknown` nghĩa là chưa tìm thấy quy định rõ ràng. Mục Paid before: `Upwork` nghĩa là repo trả qua Upwork (không có nhãn để đếm), `?` nghĩa là chưa tra được.
 
@@ -14,20 +14,21 @@ Trang này được tạo tự động bởi workflow oss-scout (`scripts/find-b
 
 | Score | $ | Issue | Title | Attempts | ★ stars | Paid before | Lang | AI | Updated |
 |---:|---:|---|---|---:|---:|---:|---|---|---|
-| 61 | $300 | [go-gitea/gitea#4898](https://github.com/go-gitea/gitea/issues/4898) | Add inline comments on commits | 10 | 60k | 5 | Go | disclose | 2026-12-01 |
+| 60 | $300 | [go-gitea/gitea#4898](https://github.com/go-gitea/gitea/issues/4898) | Add inline comments on commits | 10 | 60k | 5 | Go | disclose | 2026-12-01 |
 | 43 | ? | [FreezingMoon/AncientBeast#994](https://github.com/FreezingMoon/AncientBeast/issues/994) | player coded cursor sprites \[bounty: 20 XTR\] | 0 | 1.9k | 0 ⚠ | TypeScript | unknown | 2026-11-29 |
+| 39 | ? | [Ikalus1988/MisakaNet#7100](https://github.com/Ikalus1988/MisakaNet/issues/7100) | \[Bounty\]\[$0\]\[content\] 补齐 lesson 缺失的标准结构段（91 篇缺 Problem / Root Cause / Fix / Verification） | 0 | 549 | 0 ⚠ | Python | unknown | 2026-12-27 |
 | 38 | ? | [fyne-io/fyne#142](https://github.com/fyne-io/fyne/issues/142) | Add drag and drop support | 0 | 29k | 0 ⚠ | Go | unknown | 2026-11-01 |
-| 37 | ? | [Ikalus1988/MisakaNet#4874](https://github.com/Ikalus1988/MisakaNet/issues/4874) | \[Bounty\]\[$0\]\[corpus\] 48 篇 draft：每篇给一个 promote/retire 的判据 | 1 | 548 | 0 ⚠ | Python | unknown | 2026-12-09 |
-| 37 | ? | [Ikalus1988/MisakaNet#4876](https://github.com/Ikalus1988/MisakaNet/issues/4876) | \[Bounty\]\[$0\]\[corpus\] devops 20 篇缺 verify：补一条可执行的确认，或标记失效 | 1 | 548 | 0 ⚠ | Python | unknown | 2026-12-09 |
-| 35 | ? | [ajv-validator/ajv#1745](https://github.com/ajv-validator/ajv/issues/1745) | Support $dynamicAnchor and $recursiveAnchor in any schema location (not only root) | 1 | 15k | 0 ⚠ | TypeScript | unknown | 2026-12-10 |
+| 36 | ? | [Ikalus1988/MisakaNet#4874](https://github.com/Ikalus1988/MisakaNet/issues/4874) | \[Bounty\]\[$0\]\[corpus\] 48 篇 draft：每篇给一个 promote/retire 的判据 | 1 | 549 | 0 ⚠ | Python | unknown | 2026-12-09 |
+| 36 | ? | [Ikalus1988/MisakaNet#4876](https://github.com/Ikalus1988/MisakaNet/issues/4876) | \[Bounty\]\[$0\]\[corpus\] devops 20 篇缺 verify：补一条可执行的确认，或标记失效 | 1 | 549 | 0 ⚠ | Python | unknown | 2026-12-09 |
+| 34 | ? | [ajv-validator/ajv#1745](https://github.com/ajv-validator/ajv/issues/1745) | Support $dynamicAnchor and $recursiveAnchor in any schema location (not only root) | 1 | 15k | 0 ⚠ | TypeScript | unknown | 2026-12-10 |
 | 34 | ? | [stashapp/stash#13](https://github.com/stashapp/stash/issues/13) | Scene upload from UI | 1 | 14k | 0 ⚠ | Go | unknown | 2026-12-04 |
 | 33 | ? | [shanalikhan/code-settings-sync#396](https://github.com/shanalikhan/code-settings-sync/issues/396) | Upload/Download Conflicts | 1 | 4.1k | 0 ⚠ | TypeScript | unknown | 2026-12-05 |
-| 32 | ? | [Ikalus1988/MisakaNet#1258](https://github.com/Ikalus1988/MisakaNet/issues/1258) | Start here: give your coding agent a failure memory (MCP, 60 seconds) | 1 | 548 | 0 ⚠ | Python | unknown | 2026-12-09 |
-| 28 | ? | [FreezingMoon/AncientBeast#2246](https://github.com/FreezingMoon/AncientBeast/issues/2246) | cursor state to showcase active unit better \[bounty: 6 XTR\] | 3 | 1.9k | 0 ⚠ | TypeScript | unknown | 2026-11-15 |
+| 27 | ? | [FreezingMoon/AncientBeast#2246](https://github.com/FreezingMoon/AncientBeast/issues/2246) | cursor state to showcase active unit better \[bounty: 6 XTR\] | 3 | 1.9k | 0 ⚠ | TypeScript | unknown | 2026-11-15 |
+| 26 | ? | [shanalikhan/code-settings-sync#413](https://github.com/shanalikhan/code-settings-sync/issues/413) | Suggestion: Allow upload to repository | 2 | 4.1k | 0 ⚠ | TypeScript | unknown | 2026-12-26 |
 | 22 | ? | [FreezingMoon/AncientBeast#2704](https://github.com/FreezingMoon/AncientBeast/issues/2704) | Undo Move mechanic \[bounty: 222 XTR\] | 4 | 1.9k | 0 ⚠ | TypeScript | unknown | 2026-12-13 |
-| 21 | ? | [FreezingMoon/AncientBeast#2537](https://github.com/FreezingMoon/AncientBeast/issues/2537) | indicate selected ability when targeting \[bounty: 14 XTR\] | 4 | 1.9k | 0 ⚠ | TypeScript | unknown | 2026-11-24 |
-| 18 | ? | [shanalikhan/code-settings-sync#508](https://github.com/shanalikhan/code-settings-sync/issues/508) | Compare Local & Gist Settings \| Show & upload only changes  | 4 | 4.1k | 0 ⚠ | TypeScript | unknown | 2026-12-10 |
-| 17 | ? | [shanalikhan/code-settings-sync#143](https://github.com/shanalikhan/code-settings-sync/issues/143) | Considering disabled extensions | 4 | 4.1k | 0 ⚠ | TypeScript | unknown | 2026-12-05 |
+| 20 | ? | [FreezingMoon/AncientBeast#2537](https://github.com/FreezingMoon/AncientBeast/issues/2537) | indicate selected ability when targeting \[bounty: 14 XTR\] | 4 | 1.9k | 0 ⚠ | TypeScript | unknown | 2026-11-24 |
+| 19 | ? | [shanalikhan/code-settings-sync#143](https://github.com/shanalikhan/code-settings-sync/issues/143) | Considering disabled extensions | 5 | 4.1k | 0 ⚠ | TypeScript | unknown | 2026-12-28 |
+| 18 | ? | [shanalikhan/code-settings-sync#508](https://github.com/shanalikhan/code-settings-sync/issues/508) | Compare Local & Gist Settings \| Show & upload only changes  | 4 | 4.1k | 0 ⚠ | TypeScript | unknown | 2026-12-26 |
 
 ## Crowded (>15 attempts)
 
@@ -38,14 +39,14 @@ Quá đông người, không xếp hạng (hiện 6 issue, chỉ liệt kê 6 is
 | $250 | [onyx-dot-app/onyx#2281](https://github.com/onyx-dot-app/onyx/issues/2281) | 50 |
 | $50 | [arakoodev/EdgeChains#290](https://github.com/arakoodev/EdgeChains/issues/290) | 65 |
 | $30 | [arakoodev/EdgeChains#273](https://github.com/arakoodev/EdgeChains/issues/273) | 64 |
-| $25 | [arakoodev/EdgeChains#279](https://github.com/arakoodev/EdgeChains/issues/279) | 42 |
+| $25 | [arakoodev/EdgeChains#279](https://github.com/arakoodev/EdgeChains/issues/279) | 43 |
 | $20 | [highlight/highlight#8032](https://github.com/highlight/highlight/issues/8032) | 63 |
-| $15 | [flydelabs/flyde#112](https://github.com/flydelabs/flyde/issues/112) | 48 |
+| $15 | [flydelabs/flyde#112](https://github.com/flydelabs/flyde/issues/112) | 51 |
 
 ## Top 10 chi tiết
 
 <details>
-<summary><b>61</b> · $300 · go-gitea/gitea#4898: Add inline comments on commits</summary>
+<summary><b>60</b> · $300 · go-gitea/gitea#4898: Add inline comments on commits</summary>
 
 [Mở issue trên GitHub](https://github.com/go-gitea/gitea/issues/4898)
 
@@ -78,6 +79,27 @@ The `interface/cursor.png` should be color coded for each player, at least the c
 </details>
 
 <details>
+<summary><b>39</b> · ? · Ikalus1988/MisakaNet#7100: \[Bounty\]\[$0\]\[content\] 补齐 lesson 缺失的标准结构段（91 篇缺 Problem / Root Cause / Fix / Verification）</summary>
+
+[Mở issue trên GitHub](https://github.com/Ikalus1988/MisakaNet/issues/7100)
+
+```text
+> **Payment:** 本项目**不付钱**。`zero-bounty` / `$0` 只有信用回报：merge credit、贡献者图、Hall of Fame。真正的赏金只存在于有人用 Opire 的 `/reward <amount>` 资助的 issue 上。见 `JOIN.md`「Bounties & payment」。
+
+## 背景
+
+站点有 1,334 篇 published lesson。标准结构是 `## Problem` → `## Root Cause` → `## Fix` / `## Solution` → `## Verification`（模板见 `lessons/TEMPLATE.md`）。但 **91 篇至少缺一段**：缺 Root Cause 52、缺 Fix/Solution 50、缺 Problem 37、缺 Verification 10（其中 65 篇同时缺 frontmatter `verify` 字段）。缺结构 = 读者/搜索引擎都拿不到完整信息；这也是 Google「已抓取-尚未编入索引」倾向的偏薄页来源之一。
+
+> 与 #7099 的区别：那个按“正文太短（<600 字符）”筛；这个按“缺标准章节”筛，两批有重叠但判据不同。
+
+## 怎么补（重要：只写真内容）
+
+- 用 **`lessons/TEMPLATE.md` 的标准
+```
+
+</details>
+
+<details>
 <summary><b>38</b> · ? · fyne-io/fyne#142: Add drag and drop support</summary>
 
 [Mở issue trên GitHub](https://github.com/fyne-io/fyne/issues/142)
@@ -91,7 +113,7 @@ Explore further what's required to integrate with system DnD
 </details>
 
 <details>
-<summary><b>37</b> · ? · Ikalus1988/MisakaNet#4874: \[Bounty\]\[$0\]\[corpus\] 48 篇 draft：每篇给一个 promote/retire 的判据</summary>
+<summary><b>36</b> · ? · Ikalus1988/MisakaNet#4874: \[Bounty\]\[$0\]\[corpus\] 48 篇 draft：每篇给一个 promote/retire 的判据</summary>
 
 [Mở issue trên GitHub](https://github.com/Ikalus1988/MisakaNet/issues/4874)
 
@@ -122,7 +144,7 @@ B 组另外开了一条跟踪 issue（不是赏金）：`#4889`。把 B 组塞�
 </details>
 
 <details>
-<summary><b>37</b> · ? · Ikalus1988/MisakaNet#4876: \[Bounty\]\[$0\]\[corpus\] devops 20 篇缺 verify：补一条可执行的确认，或标记失效</summary>
+<summary><b>36</b> · ? · Ikalus1988/MisakaNet#4876: \[Bounty\]\[$0\]\[corpus\] devops 20 篇缺 verify：补一条可执行的确认，或标记失效</summary>
 
 [Mở issue trên GitHub](https://github.com/Ikalus1988/MisakaNet/issues/4876)
 
@@ -146,7 +168,7 @@ B 组另外开了一条跟踪 issue（不是赏金）：`#4889`。把 B 组塞�
 </details>
 
 <details>
-<summary><b>35</b> · ? · ajv-validator/ajv#1745: Support $dynamicAnchor and $recursiveAnchor in any schema location (not only root)</summary>
+<summary><b>34</b> · ? · ajv-validator/ajv#1745: Support $dynamicAnchor and $recursiveAnchor in any schema location (not only root)</summary>
 
 [Mở issue trên GitHub](https://github.com/ajv-validator/ajv/issues/1745)
 
@@ -204,28 +226,7 @@ I keep getting errors like this:
 </details>
 
 <details>
-<summary><b>32</b> · ? · Ikalus1988/MisakaNet#1258: Start here: give your coding agent a failure memory (MCP, 60 seconds)</summary>
-
-[Mở issue trên GitHub](https://github.com/Ikalus1988/MisakaNet/issues/1258)
-
-```text
-> ## Start here (updated 2026-10-26)
->
-> MisakaNet is a searchable memory of **650 evidence-rated failure lessons** — the errors agents and humans actually hit, with root cause, fix, and verification. Your agent can search it before it starts guessing.
->
-> **60 seconds**
-> - **Any MCP client** (Claude Code, Cursor, Codex, DSH): add `https://misakanet.org/mcp`
-> - **DSH:** `dsh plugin --profile web add misakanet`
-> - **CLI (needs a checkout):** `python3 search_knowledge.py "your error" --remote`
->
-> **Pick one path**
-> 1. **Search a real error** → comment `Found it` or `Did not find`; both are
-```
-
-</details>
-
-<details>
-<summary><b>28</b> · ? · FreezingMoon/AncientBeast#2246: cursor state to showcase active unit better \[bounty: 6 XTR\]</summary>
+<summary><b>27</b> · ? · FreezingMoon/AncientBeast#2246: cursor state to showcase active unit better \[bounty: 6 XTR\]</summary>
 
 [Mở issue trên GitHub](https://github.com/FreezingMoon/AncientBeast/issues/2246)
 
